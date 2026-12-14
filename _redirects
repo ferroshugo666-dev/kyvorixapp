@@ -1,1 +1,7 @@
-﻿/:page.html /:page 301
+﻿/tools/* https://kyvorixapp.com/ 301
+/games/* https://kyvorixapp.com/ 301
+/en/* https://kyvorixapp.com/ 301
+/it/* https://kyvorixapp.com/ 301
+/webp-to-png https://kyvorixapp.com/ 301
+/jpg-to-webp https://kyvorixapp.com/ 301
+/tools/split-pdf/ https://kyvorixapp.com/ 301
