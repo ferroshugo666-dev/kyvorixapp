@@ -1,0 +1,14 @@
+﻿You are editing a static HTML site in this repo. Task: change the narrative voice of article bodies from invented personal experience to reporting voice.
+
+Scope: all *.html EXCEPT about.html, author-hugo.html, contact.html, privacy.html, terms.html, 404.html, index.html.
+
+Rules:
+1. Hugo is the reporter. "I checked", "I compared", "I calculated", "I reviewed the listings" are fine and should stay.
+2. Remove claims that Hugo personally: bought groceries or a car, applied to jobs, visited or toured apartments, lived in Austin/Dallas/Houston/Lakewood, had a landlord, paid a specific bill, switched phone carriers, or negotiated his own rent or fees. Rewrite those sentences as reporting: what listings show, what stores charge, what employers post, what a renter in that situation faces.
+3. Remove the recurring cousin / friend / reader-email characters (cousin in Houston, cousin in LA, cousin in daycare, cousin with the warehouse job, Maria in El Paso, Luis, the mortgage reader). Replace with neutral examples: "a renter with a 1,200 dollar budget", "in Los Angeles", or delete the anecdote if it adds nothing.
+4. "I called" claims: change to "quotes and listings checked" unless it is clearly a method step. Do not invent new phone calls, visits, dates, prices, or sources.
+5. Preserve every price, number, table, list, link, heading structure, date, and the overall length. Do not shorten articles. Do not change titles or H1s, they were already fixed.
+6. Keep the plain, direct style. Short sentences. No marketing language. Everything in English.
+7. Do not touch CSS, scripts, cookie banner, ads code, meta tags, or URLs.
+
+When done, print a summary: files changed, and 3 example before/after sentences.
